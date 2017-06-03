@@ -5,8 +5,8 @@ Företaget specialiserar sig i försäljning av energi dryck och grönsaker.
 
 ## Målgrupper och deras mål
 ### En kort beskrivning av de målgrupper ni identifierat och deras mål
-Äldre människor - Enkel användning av tekniken, lättläst, stora bilder
-Teknik Okunniga - Igen, enkel använding, simpelt gränssnitt för enklare användning
+Äldre människor - Enkel användning av tekniken, lättläst, stora bilder 
+Teknik Okunniga - Igen, enkel använding, simpelt gränssnitt för enklare användning 
 Få krav på funktionalitet - Eftersom det skall vara enkelt, få funktioner med uppenbar användning
 
 ## Företagets mål
