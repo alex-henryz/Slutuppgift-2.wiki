@@ -1,13 +1,17 @@
 # Scenarios #
 
 ### Kribbbbbbbel
-Kribbel vill mot sin egen vilja lägga in lite pengar.   
-Kribbel vill föra över pengar.
+Kribbel vill kräver broccoli.   
+Kribbel vill köpa energi dryck.
+Kribbel vill lära sig om företaget
+Kribbel vill Kontakta företaget. (ett jobb kanske? 💯 )
 
 ### Tony
-Tony vill titta på sitt saldo.  
-Tony vill ta ut pengar till kontant.
+Tony vill köpa energi dryck.  
+Tony vill köpa energi dryck.  
+Tony vill köpa energi dryck.  
+Tony vill köpa energi dryck.  
 
 ### Magdalena
-Magdalena vill kolla sina insättningar över tid.  
-Magdalena vill bringa ett nytt konto till existens.
+Magdalena vill köpa ett stort sortiment grönsaker.  
+Magdalena vill köpa både grönsaker och energi dryck.
