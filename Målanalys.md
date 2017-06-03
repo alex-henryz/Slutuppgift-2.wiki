@@ -20,7 +20,7 @@ Företagets mål är att förse de mindre teknikliterära människorna i vårt s
 
 >hur ni kan undvika eller minska dessa.
 
-I nuläget skulle både skulle både tonåringar och pensionärer använda appen (då den är skräddarsydd för äldre). Då måste jag naturligtvis när jag gör en ändring bestämma mig eller ge båda grupper det dem vill. Eftersom pensionärs delen är i UIn och inte i innehållet på sidan kan jag ändra dem separat.
+I nuläget skulle både skulle både tonåringar och pensionärer använda appen (då den är skräddarsydd för äldre men säljer energi dryck). Då måste jag naturligtvis när jag gör en ändring bestämma mig eller ge båda grupper det dem vill. Eftersom pensionärs delen är i UIn och inte i innehållet på sidan kan jag ändra dem separat.
 
 ## Lärdomar & reflektioner
 
